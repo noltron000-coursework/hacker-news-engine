@@ -1,6 +1,7 @@
 {
 	"name": "hacker-news-engine",
 	"version": "0.1.0",
+	"license": "MIT",
 	"private": true,
 	"homepage": "https://noltron000.github.io/hacker-news-engine",
 	"dependencies": {
